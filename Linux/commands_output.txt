@@ -1,0 +1,97 @@
+=== ls -la ~ ===
+total 22677
+drwxr-xr-x 1 Hp 197121        0 Dec  2 20:49 ./
+drwxr-xr-x 1 Hp 197121        0 Sep  1 20:35 ../
+drwxr-xr-x 1 Hp 197121        0 Sep 18 22:18 .anaconda/
+-rw-r--r-- 1 Hp 197121    19469 Dec  1 22:49 .bash_history
+-rw-r--r-- 1 Hp 197121       99 Nov 21 12:33 .bash_profile
+-rw-r--r-- 1 Hp 197121       30 Nov 20 20:50 .bashrc
+drwxr-xr-x 1 Hp 197121        0 Sep 20 12:46 .conda/
+drwxr-xr-x 1 Hp 197121        0 Sep 18 22:24 .continuum/
+drwxr-xr-x 1 Hp 197121        0 Nov 13 13:30 .copilot/
+-rw-r--r-- 1 Hp 197121       86 Nov 21 12:36 .gitconfig
+drwxr-xr-x 1 Hp 197121        0 Apr  4  2026 .idlerc/
+drwxr-xr-x 1 Hp 197121        0 Sep 21 19:45 .ipynb_checkpoints/
+drwxr-xr-x 1 Hp 197121        0 Sep 20 12:49 .ipython/
+drwxr-xr-x 1 Hp 197121        0 Sep 20 12:39 .jupyter/
+-rw-r--r-- 1 Hp 197121       26 Nov 21 16:40 .lesshst
+drwxr-xr-x 1 Hp 197121        0 Sep  4 22:10 .ms-ad/
+-rw-r--r-- 1 Hp 197121        0 Nov 17 10:44 .node_repl_history
+-rw-r--r-- 1 Hp 197121       11 Nov 13 13:41 .python_history
+drwxr-xr-x 1 Hp 197121        0 Nov 17 10:52 .vscode/
+drwxr-xr-x 1 Hp 197121        0 May  4  2026 .vscode-shared/
+drwxr-xr-x 1 Hp 197121        0 Feb 21  2025 3D Objects/
+drwxr-xr-x 1 Hp 197121        0 Dec  2 20:44 API/
+drwxr-xr-x 1 Hp 197121        0 Sep  1 20:34 AppData/
+lrwxrwxrwx 1 Hp 197121       27 Sep  1 20:33 Application Data -> /c/Users/Hp/AppData/Roaming/
+drwxr-xr-x 1 Hp 197121        0 Sep  1 20:43 Contacts/
+lrwxrwxrwx 1 Hp 197121       55 Sep  1 20:33 Cookies -> /c/Users/Hp/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Hp 197121        0 Dec  1 22:34 Desktop/
+drwxr-xr-x 1 Hp 197121        0 Dec  2 20:50 DeveloperPortfolio/
+drwxr-xr-x 1 Hp 197121        0 Oct 22 13:18 Documents/
+drwxr-xr-x 1 Hp 197121        0 Dec  2 09:54 Downloads/
+drwxr-xr-x 1 Hp 197121        0 Sep  1 20:34 Favorites/
+-rw-r--r-- 1 Hp 197121     3149 Sep 14 22:07 Firstprogram.py
+-rw-r--r-- 1 Hp 197121      300 Sep  7 10:54 Firstprogram3.py
+-rw-r--r-- 1 Hp 197121        2 Oct  6 10:34 HTML Tutorial
+drwxr-xr-x 1 Hp 197121        0 Dec  1 14:15 IntelGraphicsProfiles/
+drwxr-xr-x 1 Hp 197121        0 Sep  1 20:43 Links/
+drwxr-xr-x 1 Hp 197121        0 Dec  2 20:46 Linux/
+lrwxrwxrwx 1 Hp 197121       25 Sep  1 20:33 Local Settings -> /c/Users/Hp/AppData/Local/
+drwxr-xr-x 1 Hp 197121        0 Oct 19 13:07 Music/
+lrwxrwxrwx 1 Hp 197121       21 Sep  1 20:33 My Documents -> /c/Users/Hp/Documents/
+-rw-r--r-- 1 Hp 197121 15728640 Dec  1 13:12 NTUSER.DAT
+-rw-r--r-- 1 Hp 197121    65536 Sep  1 20:33 NTUSER.DAT{ee275651-a615-11f1-bda9-e081e1800d9a}.TM.blf
+-rw-r--r-- 1 Hp 197121   524288 Sep  1 20:33 NTUSER.DAT{ee275651-a615-11f1-bda9-e081e1800d9a}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Hp 197121   524288 Sep  1 20:33 NTUSER.DAT{ee275651-a615-11f1-bda9-e081e1800d9a}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 Hp 197121       63 Sep  1 20:33 NetHood -> /c/Users/Hp/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Hp 197121        0 Oct 25 13:41 New folder/
+drwxr-xr-x 1 Hp 197121        0 Nov 25 21:15 OneDrive/
+drwxr-xr-x 1 Hp 197121        0 Nov 25 21:19 Pictures/
+drwxr-xr-x 1 Hp 197121        0 Dec  2 20:44 Portfolio/
+lrwxrwxrwx 1 Hp 197121       63 Sep  1 20:33 PrintHood -> /c/Users/Hp/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+-rw-r--r-- 1 Hp 197121       12 Nov 20 21:45 README.md
+lrwxrwxrwx 1 Hp 197121       52 Sep  1 20:33 Recent -> /c/Users/Hp/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Hp 197121        0 Sep  1 20:43 Saved Games/
+drwxr-xr-x 1 Hp 197121        0 Dec  2 20:44 Screenshots/
+drwxr-xr-x 1 Hp 197121        0 Sep  1 20:44 Searches/
+lrwxrwxrwx 1 Hp 197121       52 Sep  1 20:33 SendTo -> /c/Users/Hp/AppData/Roaming/Microsoft/Windows/SendTo/
+drwxr-xr-x 1 Hp 197121        0 Dec  2 20:44 ShellScripts/
+lrwxrwxrwx 1 Hp 197121       56 Sep  1 20:33 Start Menu -> /c/Users/Hp/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Hp 197121       55 Sep  1 20:33 Templates -> /c/Users/Hp/AppData/Roaming/Microsoft/Windows/Templates/
+-rwxr-xr-x 1 Hp 197121      420 Sep 28 12:54 This PC - Shortcut.lnk*
+-rw-r--r-- 1 Hp 197121       62 Apr 25  2026 Untitled-1.py
+-rw-r--r-- 1 Hp 197121      337 Sep 21 19:45 Untitled.ipynb
+drwxr-xr-x 1 Hp 197121        0 Oct 19 13:07 Videos/
+drwxr-xr-x 1 Hp 197121        0 Sep 18 22:31 anaconda3/
+drwxr-xr-x 1 Hp 197121        0 Oct 23 19:52 bash_lab/
+drwxr-xr-x 1 Hp 197121        0 Nov 20 20:49 bin/
+drwxr-xr-x 1 Hp 197121        0 Oct 23 21:11 cse103_backups/
+drwxr-xr-x 1 Hp 197121        0 Nov 16 13:55 cse103_lab/
+drwxr-xr-x 1 Hp 197121        0 Dec  1 21:07 developer-portfolio/
+-rw-r--r-- 1 Hp 197121     2956 May  2  2026 fifthprogram.py
+-rw-r--r-- 1 Hp 197121        0 Sep  6 12:30 firstprogram2.py
+-rw-r--r-- 1 Hp 197121     2624 Oct  5 15:02 fourthprogram.py
+-rw-r--r-- 1 Hp 197121     9958 Oct 13 00:37 mam.py
+-rw-r--r-- 1 Hp 197121        0 Sep 18 12:58 mamprogram.py
+-rw-r--r-- 1 Hp 197121  2097152 Sep  1 20:33 ntuser.dat.LOG1
+-rw-r--r-- 1 Hp 197121  3997696 Sep  1 20:33 ntuser.dat.LOG2
+-rw-r--r-- 1 Hp 197121       20 Sep  1 20:43 ntuser.ini
+-rw-r--r-- 1 Hp 197121       14 Oct  6 10:34 position.css
+-rw-r--r-- 1 Hp 197121     4377 Sep 21 10:30 secondprogram.py
+-rw-r--r-- 1 Hp 197121     1273 May  7  2026 sixthprogram.py
+drwxr-xr-x 1 Hp 197121        0 Oct 23 21:18 test_dir/
+-rw-r--r-- 1 Hp 197121     1647 Apr 27  2026 thirdprogram.py
+
+=== ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      999     998     999      23376  pty0      197609 20:44:34 /usr/bin/bash
+      998       1     998      20624  ?         197609 20:44:34 /usr/bin/mintty
+     1101     999    1100      24268  pty0      197609 20:51:37 /usr/bin/bash
+     1100     999    1100      25748  pty0      197609 20:51:37 /usr/bin/ps
+
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  238G  117G  121G  50% /
+
+=== free -h ===
