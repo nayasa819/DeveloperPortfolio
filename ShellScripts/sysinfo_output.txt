@@ -1,0 +1,16 @@
+==========================================
+Name: Nayasa | Roll No: 2601840005 | Date: Wed Dec  2 21:02:19 IST 2026
+==========================================
+CPU: Intel(R) Core(TM) i5-8365U CPU @ 1.60GHz | Cores: 4
+Memory: Total = 7.81 GB | Used = 5.93 GB
+Top 3 Processes by CPU:
+
+Name             Id        CPU
+----             --        ---
+chrome        14760 3631.28125
+chrome        18080 2523.21875
+PSExpressCore 14496 1701.21875
+
+
+==========================================
+Report generated successfully.
